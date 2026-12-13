@@ -36,7 +36,7 @@ Continuem da próxima carta preta. Se ninguém completou, reembaralhem todas as 
 |---|---|---|
 | **A** | **Voto de Confiança.** Antes da votação, outro jogador pode manter o líder por mais uma incursão. Na seguinte, votem obrigatoriamente. | **Tesouro.** Some 2 ao saque além do feijão da revelação. Descarte o Ás. |
 | **J** | **Fuga.** Durante a exploração ou entre combates, saia sozinho com suas cartas, feijões e prêmios. Abra mão do saque, dos Oráculos e do leilão. | **Altar.** Façam a oferenda abaixo. |
-| **Q** | **Salvo-Conduto.** Dispense outro jogador quando o líder o designar. O líder escolhe outra pessoa elegível. Só vale se houver substituto. | **Patrulha.** Pelo resto da incursão, só gestos. As cartas continuam valendo. |
+| **Q** | **Salvo-Conduto.** Dispense outro jogador quando o líder o designar. O líder escolhe outra pessoa elegível. Só vale se houver substituto. | **Patrulha.** Pelo resto da incursão, só gestos. As cartas continuam valendo. A cada quebra de silêncio, revelem mais 2 cartas pretas (ou as que restarem) e coloquem no fim da fila. |
 | **K** | **Motim.** Durante a exploração ou entre combates, revele e descarte o K. Se outro presente, além do líder, apoiar publicamente, o líder cai. Ele vota na eleição aberta imediata, mas não concorre. Sem apoio, o líder fica e a carta é gasta. Uma tentativa por jogador e um único sucesso por incursão, inclusive após Voto de Confiança. | **Oráculo.** Na extração, o líder o entrega a um sobrevivente. Antes da decisão de abrir outro par, o dono pode gastá-lo para espiar as próximas duas cartas (ou a única restante). Devolva na mesma ordem e decida o que contar. |
 
 **Altar.** Quem está presente e tem feijão disponível negocia, esconde **zero ou um** na mão e revela junto com os demais.
